@@ -9,9 +9,9 @@ const fs = require("fs");
 const path = require("path");
 
 // 설정: 자료 저장소 및 일정 파일 경로 (절대 경로로 설정하는 것이 클로드 데스크탑에서 안정적임)
-const BASE_DIR = "c:/Users/rlead/Desktop/git/SSAFYToDo";
+const BASE_DIR = "c:/Users/rlead/Desktop/git/SSADO";
 const MATERIALS_DIR = path.join(BASE_DIR, "materials");
-const SCHEDULE_FILE = path.join(BASE_DIR, "src/data/schedule.json");
+const SCHEDULE_FILE = path.join(BASE_DIR, "public/data/schedule.json");
 
 const server = new Server(
   {
